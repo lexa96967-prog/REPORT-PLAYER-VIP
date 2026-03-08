@@ -1,0 +1,369 @@
+local _Players = game:GetService('Players')
+local _StarterGui = game:GetService('StarterGui')
+local _UserInputService = game:GetService('UserInputService')
+local _LocalPlayer = _Players.LocalPlayer
+local u5 = 'XPLOITERCOMUNITY0101'
+local u6 = 'XPLOITER-'
+local u7 = 172800
+local u8 = 'https://raw.githubusercontent.com/lexa96967-prog/BY-KAI-XPLOITERCOMuNITY/refs/heads/main/Report%20player-epstein-files'
+local _ScreenGui = Instance.new('ScreenGui')
+
+_ScreenGui.Name = 'KeySystemGui'
+_ScreenGui.ResetOnSpawn = false
+
+local v10 = _LocalPlayer
+
+_ScreenGui.Parent = _LocalPlayer.WaitForChild(v10, 'PlayerGui')
+
+local _Frame = Instance.new('Frame')
+
+_Frame.Name = 'MainFrame'
+_Frame.Size = UDim2.new(0, 450, 0, 240)
+_Frame.Position = UDim2.new(0.5, 0, 0.5, 0)
+_Frame.AnchorPoint = Vector2.new(0.5, 0.5)
+_Frame.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+_Frame.BorderSizePixel = 0
+_Frame.Active = true
+_Frame.Parent = _ScreenGui
+_Frame.Visible = false
+
+local _TextLabel = Instance.new('TextLabel')
+
+_TextLabel.Name = 'Header'
+_TextLabel.Size = UDim2.new(1, 0, 0, 36)
+_TextLabel.BackgroundColor3 = Color3.fromRGB(45, 45, 48)
+_TextLabel.Text = 'Key System - XPLOITERCOMUNITY'
+_TextLabel.TextSize = 18
+_TextLabel.Font = Enum.Font.GothamBold
+_TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+_TextLabel.Parent = _Frame
+
+local _TextButton = Instance.new('TextButton')
+
+_TextButton.Size = UDim2.new(0, 36, 0, 28)
+_TextButton.Position = UDim2.new(1, -40, 0, 4)
+_TextButton.Text = 'X'
+_TextButton.Font = Enum.Font.GothamBold
+_TextButton.TextSize = 16
+_TextButton.Parent = _TextLabel
+
+local _Frame2 = Instance.new('Frame')
+
+_Frame2.Size = UDim2.new(1, -10, 1, -46)
+_Frame2.Position = UDim2.new(0, 5, 0, 40)
+_Frame2.BackgroundTransparency = 1
+_Frame2.Parent = _Frame
+
+local _TextLabel2 = Instance.new('TextLabel')
+
+_TextLabel2.Size = UDim2.new(0, 120, 0, 24)
+_TextLabel2.Position = UDim2.new(0, 8, 0, 4)
+_TextLabel2.Text = 'Enter Key:'
+_TextLabel2.Font = Enum.Font.GothamSemibold
+_TextLabel2.TextSize = 14
+_TextLabel2.TextColor3 = Color3.fromRGB(235, 235, 235)
+_TextLabel2.BackgroundTransparency = 1
+_TextLabel2.Parent = _Frame2
+
+local _TextBox = Instance.new('TextBox')
+
+_TextBox.Size = UDim2.new(0, 280, 0, 28)
+_TextBox.Position = UDim2.new(0, 8, 0, 30)
+_TextBox.PlaceholderText = 'Type your key here...'
+_TextBox.Text = ''
+_TextBox.Font = Enum.Font.Gotham
+_TextBox.TextSize = 16
+_TextBox.TextColor3 = Color3.fromRGB(10, 10, 10)
+_TextBox.ClearTextOnFocus = false
+_TextBox.BackgroundColor3 = Color3.fromRGB(240, 240, 240)
+_TextBox.Parent = _Frame2
+
+local _TextButton2 = Instance.new('TextButton')
+
+_TextButton2.Size = UDim2.new(0, 100, 0, 28)
+_TextButton2.Position = UDim2.new(0, 300, 0, 30)
+_TextButton2.Text = 'Check Key'
+_TextButton2.Font = Enum.Font.GothamBold
+_TextButton2.TextSize = 14
+_TextButton2.Parent = _Frame2
+
+local _TextLabel3 = Instance.new('TextLabel')
+
+_TextLabel3.Size = UDim2.new(1, -16, 0, 40)
+_TextLabel3.Position = UDim2.new(0, 8, 0, 68)
+_TextLabel3.Text = 'Status: Key not checked yet'
+_TextLabel3.TextSize = 14
+_TextLabel3.TextColor3 = Color3.fromRGB(220, 220, 220)
+_TextLabel3.TextWrapped = true
+_TextLabel3.Font = Enum.Font.Gotham
+_TextLabel3.BackgroundTransparency = 1
+_TextLabel3.Parent = _Frame2
+
+local _Frame3 = Instance.new('Frame')
+
+_Frame3.Size = UDim2.new(1, -16, 0, 2)
+_Frame3.Position = UDim2.new(0, 8, 0, 110)
+_Frame3.BackgroundColor3 = Color3.fromRGB(60, 60, 60)
+_Frame3.Parent = _Frame2
+
+local _TextLabel4 = Instance.new('TextLabel')
+
+_TextLabel4.Size = UDim2.new(0, 200, 0, 20)
+_TextLabel4.Position = UDim2.new(0, 8, 0, 120)
+_TextLabel4.Text = 'Get Key (Mini-game)'
+_TextLabel4.Font = Enum.Font.GothamSemibold
+_TextLabel4.TextSize = 14
+_TextLabel4.TextColor3 = Color3.fromRGB(235, 235, 235)
+_TextLabel4.BackgroundTransparency = 1
+_TextLabel4.Parent = _Frame2
+
+local _TextButton3 = Instance.new('TextButton')
+
+_TextButton3.Size = UDim2.new(0, 100, 0, 28)
+_TextButton3.Position = UDim2.new(0, 8, 0, 145)
+_TextButton3.Text = 'Start Game'
+_TextButton3.Font = Enum.Font.GothamBold
+_TextButton3.TextSize = 14
+_TextButton3.Parent = _Frame2
+
+local _TextLabel5 = Instance.new('TextLabel')
+
+_TextLabel5.Size = UDim2.new(0, 260, 0, 28)
+_TextLabel5.Position = UDim2.new(0, 120, 0, 145)
+_TextLabel5.Text = 'Press Start. Wait for Claim button, then click fast!'
+_TextLabel5.TextWrapped = true
+_TextLabel5.TextSize = 13
+_TextLabel5.Font = Enum.Font.Gotham
+_TextLabel5.TextColor3 = Color3.fromRGB(220, 220, 220)
+_TextLabel5.BackgroundTransparency = 1
+_TextLabel5.Parent = _Frame2
+
+local _TextButton4 = Instance.new('TextButton')
+
+_TextButton4.Size = UDim2.new(0, 110, 0, 32)
+_TextButton4.Position = UDim2.new(0, 8, 0, 180)
+_TextButton4.Text = 'Claim'
+_TextButton4.Font = Enum.Font.GothamBold
+_TextButton4.TextSize = 16
+_TextButton4.Visible = false
+_TextButton4.Parent = _Frame2
+
+local _TextLabel6 = Instance.new('TextLabel')
+
+_TextLabel6.Size = UDim2.new(0, 300, 0, 28)
+_TextLabel6.Position = UDim2.new(0, 130, 0, 180)
+_TextLabel6.Text = ''
+_TextLabel6.TextWrapped = true
+_TextLabel6.Font = Enum.Font.GothamSemibold
+_TextLabel6.TextSize = 14
+_TextLabel6.TextColor3 = Color3.fromRGB(230, 230, 230)
+_TextLabel6.BackgroundTransparency = 1
+_TextLabel6.Parent = _Frame2
+
+local _TextButton5 = Instance.new('TextButton')
+
+_TextButton5.Size = UDim2.new(0, 80, 0, 28)
+_TextButton5.Position = UDim2.new(1, -88, 1, -34)
+_TextButton5.AnchorPoint = Vector2.new(1, 0)
+_TextButton5.Text = 'Copy'
+_TextButton5.Font = Enum.Font.GothamBold
+_TextButton5.TextSize = 14
+_TextButton5.Visible = false
+_TextButton5.Parent = _Frame
+
+local u26 = false
+local u27 = nil
+local u28 = nil
+local u29 = nil
+
+local function u32(p30)
+    local v31 = p30.Position - u28
+
+    _Frame.Position = UDim2.new(u29.X.Scale, u29.X.Offset + v31.X, u29.Y.Scale, u29.Y.Offset + v31.Y)
+end
+
+_TextLabel.InputBegan:Connect(function(p33)
+    if p33.UserInputType == Enum.UserInputType.MouseButton1 or p33.UserInputType == Enum.UserInputType.Touch then
+        u26 = true
+        u28 = p33.Position
+        u29 = _Frame.Position
+
+        p33.Changed:Connect(function()
+            if p33.UserInputState == Enum.UserInputState.End then
+                u26 = false
+            end
+        end)
+    end
+end)
+_TextLabel.InputChanged:Connect(function(p34)
+    if p34.UserInputType == Enum.UserInputType.MouseMovement or p34.UserInputType == Enum.UserInputType.Touch then
+        u27 = p34
+    end
+end)
+_UserInputService.InputChanged:Connect(function(p35)
+    if p35 == u27 and u26 then
+        u32(p35)
+    end
+end)
+_TextButton.MouseButton1Click:Connect(function()
+    _Frame.Visible = false
+end)
+
+local u36 = false
+local u37 = nil
+
+local function u38()
+    return u6 .. math.random(1000, 9999)
+end
+
+_TextButton3.MouseButton1Click:Connect(function()
+    if not u36 then
+        u36 = true
+        _TextButton4.Visible = false
+        _TextLabel6.Text = ''
+        _TextButton5.Visible = false
+        _TextLabel5.Text = 'Game started... wait...'
+
+        local u39 = math.random(2, 6)
+
+        spawn(function()
+            wait(u39)
+
+            if u36 then
+                _TextButton4.Visible = true
+                _TextLabel5.Text = 'Click Claim now!'
+
+                local u40 = false
+                local u41 = nil
+
+                u41 = _TextButton4.MouseButton1Click:Connect(function()
+                    if not u40 then
+                        u40 = true
+                        u36 = false
+                        _TextButton4.Visible = false
+                        u37 = u38()
+                        _TextLabel6.Text = 'Key: ' .. u37
+                        _TextButton5.Visible = true
+                        _TextLabel5.Text = 'You won! Key displayed.'
+
+                        notify('You Won!', 'Key obtained: ' .. u37, 4)
+
+                        if u41 then
+                            u41:Disconnect()
+                        end
+                    end
+                end)
+
+                wait(3)
+
+                if u36 and not u40 then
+                    u36 = false
+                    _TextButton4.Visible = false
+                    _TextLabel5.Text = "Time's up! Try again."
+
+                    notify('Lost', 'You were too slow. Try again.', 3)
+
+                    if u41 then
+                        local v42 = u41
+
+                        u41.Disconnect(v42)
+                    end
+                end
+            end
+        end)
+    end
+end)
+_TextButton5.MouseButton1Click:Connect(function()
+    local _KeysS = _TextLabel6.Text:match('Key:%s*(%S+)')
+
+    if _KeysS then
+        pcall(function()
+            if setclipboard then
+                setclipboard(_KeysS)
+            end
+
+            notify('Copied', 'Key copied: ' .. _KeysS, 3)
+        end)
+    end
+end)
+
+local function u48()
+    local u44 = u8
+
+    if u44 and u44 ~= '' then
+        local v46, v47 = pcall(function()
+            local u45 = nil
+
+            if pcall(function()
+                u45 = game:HttpGet(u44)
+            end) then
+                loadstring(u45)()
+            end
+        end)
+
+        if not v46 then
+            notify('Error', 'Cannot run script: ' .. tostring(v47), 4)
+        end
+    end
+end
+
+_TextButton2.MouseButton1Click:Connect(function()
+    local _s = _TextBox.Text:gsub('%s+', '')
+
+    if _s == '' then
+        _TextLabel3.Text = 'Status: Please enter a key.'
+
+        notify('Key', 'Enter a key first!', 3)
+    elseif _s == u5 and true or (u37 and _s == u37 and true or false) then
+        local u50 = os.time() + u7
+
+        pcall(function()
+            _LocalPlayer:SetAttribute('KeyExpiry', u50)
+        end)
+
+        _TextLabel3.Text = 'Status: Key valid! Access granted until ' .. os.date('%c', u50)
+
+        notify('Key Valid', 'Access granted until ' .. os.date('%c', u50), 4)
+
+        _Frame.Visible = false
+
+        spawn(u48)
+    else
+        _TextLabel3.Text = 'Status: Invalid key.'
+
+        notify('Invalid Key', 'Key is incorrect.', 3)
+    end
+end)
+spawn(function()
+    wait(0.5)
+
+    local _KeyExpiry = _LocalPlayer:GetAttribute('KeyExpiry')
+
+    if _KeyExpiry and type(_KeyExpiry) == 'number' then
+        if os.time() >= _KeyExpiry then
+            _TextLabel3.Text = 'Status: Your key has expired. Enter new key.'
+            _Frame.Visible = true
+        else
+            _TextLabel3.Text = 'Status: You already have access until ' .. os.date('%c', _KeyExpiry)
+
+            notify('Auto-Validated', 'Access renewed until ' .. os.date('%c', _KeyExpiry), 4)
+
+            _Frame.Visible = false
+
+            spawn(u48)
+        end
+    else
+        _TextLabel3.Text = 'Status: No key found. Enter or get one.'
+        _Frame.Visible = true
+    end
+end)
+
+function notify(p52, p53, p54)
+    pcall(function()
+        _StarterGui:SetCore('SendNotification', {
+            Title = p52,
+            Text = p53,
+            Duration = p54 or 4,
+        })
+    end)
+end
